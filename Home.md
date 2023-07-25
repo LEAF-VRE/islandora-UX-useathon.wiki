@@ -10,4 +10,5 @@ Wishlist basics:
 - [Edit View]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
 - [Menu]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased.
+- [Showcase Sites]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
 - [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
