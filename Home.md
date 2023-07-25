@@ -13,3 +13,4 @@ Wishlist basics:
 - [Showcase Sites]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
 - [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
 - [Collection View]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views.
+- [Object View]: Fedora URI should be bolded alongside all of the other metadata fields for an object.
