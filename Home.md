@@ -7,6 +7,7 @@ Wishlist basics:
 - [User Flow]: return user to previous page after user authenticates rather than taking them to their user profile page
 - [Scalability]: provide "Manage Content" filter block on collections children view
 - [Edit View]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
+- [Edit View]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
 - [Menu]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased.
 - [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
