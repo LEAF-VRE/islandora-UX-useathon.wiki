@@ -7,3 +7,4 @@ Wishlist basics:
 - [User Flow] return user to previous page after user authenticates rather than taking them to their user profile page
 - [Scalability] provide "Manage Content" filter block on collections children view
 - [Edit View] bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
+- [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
