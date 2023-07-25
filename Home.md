@@ -9,3 +9,4 @@ Wishlist basics:
 - [Edit View]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
 - [Menu]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased.
+- [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
