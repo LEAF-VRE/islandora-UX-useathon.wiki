@@ -19,3 +19,4 @@ Issues created:
 - [Sandbox improvements]: 'Code of conduct' page link on the Landing Page leads to a broken link on Islandora site
 - [Manage Content]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
 - [Manage Content]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
+- [Language switcher]: add language switcher in the starter site for multilingual purposes (eg: https://sandbox.islandora.ca/node/24)
