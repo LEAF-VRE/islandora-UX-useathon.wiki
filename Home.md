@@ -9,8 +9,10 @@ Wishlist basics:
 - [Edit View]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
 - [Edit View]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
-- [Menu]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased.
-- [Showcase Sites]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
+- [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased.
+- [Sandbox improvements]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
 - [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
 - [Collection View]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views.
 - [Object View]: Fedora URI should be bolded alongside all of the other metadata fields for an object.
+- [Metadata organization]: Change label from "Linked Agent" to something more human friendly like "Contributions" or "Contributors"
+- [Metadata organization]: Change label from "Member of" to something more appropriate to inanimate objects such as "Part of"
