@@ -9,7 +9,7 @@ Wishlist basics:
 - [Edit View]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
 - [Edit View]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
-- [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased.
+- [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. NOTE: The issue that flagged this may actually be something separate.
 - [Sandbox improvements]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
 - [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
 - [Collection View]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views.
