@@ -6,8 +6,8 @@ Wishlist basics:
 - [User flow]: return user to associated object rather than to main media management view after ingesting media on an object
 - [User Flow]: return user to previous page after user authenticates rather than taking them to their user profile page
 - [Scalability]: provide "Manage Content" filter block on collections children view
-- [Edit View]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
-- [Edit View]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
+- [Edit Content]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
+- [Edit Content]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
 - [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. NOTE: The issue that flagged this may actually be something separate.
 - [Sandbox improvements]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
