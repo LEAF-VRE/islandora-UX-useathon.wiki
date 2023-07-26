@@ -11,7 +11,7 @@ Wishlist basics:
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
 - [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. NOTE: The issue that flagged this may actually be something separate.
 - [Sandbox improvements]: Include a page featuring Islandora 2 showcase example sites for new users to explore.
-- [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it.
+- [Media Use Relationship > PENDING]: Explore how selecting Extracted text might work for a file that is not extracted text when you upload it. Tried this in a couple of different ways this morning.
 - [Collection View]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views.
 - [Object View]: Fedora URI should be bolded alongside all of the other metadata fields for an object.
 - [Metadata organization]: Change label from "Linked Agent" to something more human friendly like "Contributions" or "Contributors"
