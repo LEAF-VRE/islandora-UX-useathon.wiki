@@ -16,3 +16,4 @@ Wishlist basics:
 - [Object View]: Fedora URI should be bolded alongside all of the other metadata fields for an object.
 - [Metadata organization]: Change label from "Linked Agent" to something more human friendly like "Contributions" or "Contributors"
 - [Metadata organization]: Change label from "Member of" to something more appropriate to inanimate objects such as "Part of"
+- [Broken Links]: 'Code of conduct' page link on the Landing Page leads to a broken link on Islandora site
