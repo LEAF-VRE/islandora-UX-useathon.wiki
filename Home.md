@@ -35,6 +35,7 @@ Below, we have included a list of the proposed changes, their category, any comp
 
 PRELIMINARY SOLUTION EXPLORED
 > [Content Presentation]: Change label from "Member of" to something more appropriate to inanimate objects such as "Part of"
+- Easy fix in the Repository Item Fields management view
 > [Content Presentation]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views. 
 - Preliminary fix committed to Branch
 > [Content Presentation]: Change label from "Linked Agent" to something more human friendly like "Contributions" or "Contributors"
