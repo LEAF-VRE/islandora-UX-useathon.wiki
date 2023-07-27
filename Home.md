@@ -1,6 +1,7 @@
 Welcome to the islandora-UX-useathon wiki!
 
 --
+
 Project Goals
 
 This project had two main goals for participants:
@@ -8,6 +9,7 @@ This project had two main goals for participants:
 2. Grow our team's familiarity with the Starter Site, working in Drupal, and to give Islandora beginners the opportunity to explore why things are the way they are.
 
 --
+
 List of UX Changes
 
 In the course of the IslandoraCon 2023 Use-a-thon, we identified a number of possible UI and UX updates that we think are worth any of the following:
@@ -29,6 +31,7 @@ Our team are not developers, so we have limited capabilities to enact some of th
 Below, we have included a list of the proposed changes, their category, any completed work/explored to that end, and next steps/actions. This information has also been included as part of each of their associated GitHub issue.
 
 --
+
 PRELIMINARY SOLUTION EXPLORED
 - [Content Presentation]: Change label from "Member of" to something more appropriate to inanimate objects such as "Part of"
 - [Content Presentation]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views.
