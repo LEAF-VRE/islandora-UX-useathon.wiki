@@ -42,13 +42,13 @@ PRELIMINARY SOLUTION EXPLORED
 - Easy fix in the Repository Item Fields management view
 > [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. NOTE: The issue that flagged this may actually be something separate.
 > [User flow]: return user to associated object rather than to main media management view after ingesting media on an object
-- Solution adopted by LEAF shared in the Issue
+- Solution adopted by LEAF shared in the Issue. Needs testing and adapting in a test instance
 > [Scalability]: provide "Manage Content" filter block on collections children view
 -  Preliminary fix committed to Branch
 > [Sandbox improvements]: Include a page featuring Islandora 2 showcase example sites for new users to explore
 - Screenshot of preliminary suggestion for structure included in the Issue
 > [User Flow]: return user to previous page after user authenticates rather than taking them to their user profile page
-- Solution adopted by LEAF shared in the Issue
+- Solution adopted by LEAF shared in the Issue. Needs testing and adapting in a test instance
 
 MORE EXTENSIVE WORK/EXPLORATION REQUIRED
 - [Sandbox improvements]: 'Code of conduct' page link on the Home Page leads to a broken link on Islandora site
