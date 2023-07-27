@@ -30,8 +30,6 @@ Our team are not developers, so we have limited capabilities to enact some of th
 
 Below, we have included a list of the proposed changes, their category, any completed work/explored to that end, and next steps/actions. This information has also been included as part of each of their associated GitHub issue.
 
---
-
 PRELIMINARY SOLUTION EXPLORED
 - [Content Presentation]: Change label from "Member of" to something more appropriate to inanimate objects such as "Part of"
 - [Content Presentation]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views.
