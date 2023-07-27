@@ -39,6 +39,7 @@ PRELIMINARY SOLUTION EXPLORED
 > [Content Presentation]: 'Member Of' could be removed from the right-hand advanced search menu for Collection Views. 
 - Preliminary fix committed to Branch
 > [Content Presentation]: Change label from "Linked Agent" to something more human friendly like "Contributions" or "Contributors"
+- Easy fix in the Repository Item Fields management view
 > [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. NOTE: The issue that flagged this may actually be something separate.
 > [User flow]: return user to associated object rather than to main media management view after ingesting media on an object
 - Solution adopted by LEAF shared in the Issue
@@ -46,12 +47,13 @@ PRELIMINARY SOLUTION EXPLORED
 -  Preliminary fix committed to Branch
 > [Sandbox improvements]: Include a page featuring Islandora 2 showcase example sites for new users to explore
 - Screenshot of preliminary suggestion for structure included in the Issue
+> [User Flow]: return user to previous page after user authenticates rather than taking them to their user profile page
+- Solution adopted by LEAF shared in the Issue
 
 MORE EXTENSIVE WORK/EXPLORATION REQUIRED
 - [Sandbox improvements]: 'Code of conduct' page link on the Home Page leads to a broken link on Islandora site
 - [Content Presentation]: Fedora URI should be bolded alongside all of the other metadata fields for an object.
 - [Discoverability]: Add "contains" as dropdown option in "Search within Collection" block
-- [User Flow]: return user to previous page after user authenticates rather than taking them to their user profile page
 - [Manage Content]: bring orphan fields into line with the 'heading' or 'dropdown' style of the Repository Item Edit View (ie: Viewer Override)
 - [Manage Content]: Help text should sit above the field but below the title > more natural flow from title to explanation to entering your metadata.
 - [Language switcher]: add language switcher in the starter site for multilingual purposes (eg: https://sandbox.islandora.ca/node/24)
