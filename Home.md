@@ -6,7 +6,7 @@ Project Goals
 
 This project had three main goals for participants:
 1. Produce an actionable list of UX changes for the Islandora Starter Site.
-2. Generate ideas for ways to grow and change how Drupal works using the example of the Starter Site.
+2. Generate ideas for ways to grow and change how aspects of the Islandora GUI work.
 3. Grow our team's familiarity with the Starter Site, working in Drupal, and to give Islandora beginners the opportunity to explore why things are the way they are.
 
 --
