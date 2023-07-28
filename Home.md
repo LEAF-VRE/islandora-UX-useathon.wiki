@@ -40,7 +40,8 @@ PRELIMINARY SOLUTION EXPLORED
 - Preliminary fix committed to Branch
 > [Content Presentation]: Change label from "Linked Agent" to something more human friendly like "Contributions" or "Contributors"
 - Easy fix in the Repository Item Fields management view
-> [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. NOTE: The issue that flagged this may actually be something separate.
+> [Sandbox improvements]: Add a placeholder Nav to the Hamburger Menu so its default styling can be showcased. 
+- Easy addition. Pairs nicely with a potential Project Showcase page's inclusion on the site
 > [User flow]: return user to associated object rather than to main media management view after ingesting media on an object
 - Solution adopted by LEAF shared in the Issue. Needs testing and adapting in a test instance
 > [Scalability]: provide "Manage Content" filter block on collections children view
